@@ -1,0 +1,12 @@
+IP,Method,Status,Attack,Severity,Path
+10.0.0.12,GET,200,Normal,Low,/index.html
+10.0.0.25,GET,403,Normal,Low,/admin
+10.0.0.33,GET,200,Normal,Low,/products
+10.0.0.44,GET,403,Directory Traversal,High,/../../../etc/passwd
+10.0.0.58,POST,401,SQL Injection,High,/login?username=admin'--
+10.0.0.61,GET,200,Normal,Low,/about
+10.0.0.72,POST,401,Unauthorized Access,Medium,/login
+10.0.0.72,POST,401,Unauthorized Access,Medium,/login
+10.0.0.81,GET,200,Normal,Low,/dashboard
+10.0.0.95,GET,404,Normal,Low,/.git/config
+10.0.0.108,GET,200,Normal,Low,/api/orders
